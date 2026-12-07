@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Deep Ocean Studio Background -->
+    <linearGradient id="ccIconBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#082f49" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+
+    <!-- Sky-Cyan Shield Accent -->
+    <linearGradient id="ccShieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+
+    <!-- Ambient Glow -->
+    <radialGradient id="ccAmbientGlow" cx="50%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="ccCardShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#020617" flood-opacity="0.6" />
+    </filter>
+  </defs>
+
+  <!-- Outer Squircle -->
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#ccIconBg)" />
+  <rect x="17" y="17" width="478" height="478" rx="111" fill="none" stroke="#ffffff" stroke-width="2" stroke-opacity="0.16" />
+
+  <!-- Ambient Glow -->
+  <circle cx="256" cy="242" r="190" fill="url(#ccAmbientGlow)" />
+
+  <!-- Shield Emblem -->
+  <g filter="url(#ccCardShadow)">
+    <path d="M256 78 L394 128 V246 C394 344 256 426 256 426 C256 426 118 344 118 246 V128 Z"
+          fill="url(#ccShieldGrad)"
+          stroke="#e0f2fe"
+          stroke-opacity="0.35"
+          stroke-width="4" />
+
+    <!-- Crisp White Chat Bubble inside Shield -->
+    <path d="M256 156 C195 156 146 198 146 250 C146 280 162 307 187 324 L178 368 L223 343 C234 346 245 347 256 347 C317 347 366 305 366 250 C366 198 317 156 256 156 Z"
+          fill="#ffffff" />
+
+    <!-- Governance Toggle Switch inside Chat Bubble -->
+    <rect x="196" y="232" width="120" height="36" rx="18" fill="#e2e8f0" />
+    <circle cx="296" cy="250" r="22" fill="#0284c7" />
+    <!-- Checkmark inside active toggle -->
+    <path d="M287 250 L293 256 L306 243" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Subtle Status Dots (Zero-Bloat / Shield) -->
+    <circle cx="222" cy="198" r="5" fill="#10b981" />
+    <rect x="236" y="194" width="54" height="8" rx="4" fill="#cbd5e1" />
+  </g>
+</svg>

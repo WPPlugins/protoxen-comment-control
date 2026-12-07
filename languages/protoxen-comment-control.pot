@@ -1,0 +1,339 @@
+# Copyright (C) 2026 ProtoXen
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: ProtoXen Comment Control 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/protoxen-comment-control\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01T15:45:47+06:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: protoxen-comment-control\n"
+
+#. Plugin Name of the plugin
+#: protoxen-comment-control.php
+msgid "ProtoXen Comment Control"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: protoxen-comment-control.php
+msgid "https://protoxen.com/products/comment-control/"
+msgstr ""
+
+#. Description of the plugin
+#: protoxen-comment-control.php
+msgid "Fast, zero-bloat comment governance, invisible anti-spam shield, privacy protection, and SEO optimization."
+msgstr ""
+
+#. Author of the plugin
+#: protoxen-comment-control.php
+msgid "ProtoXen"
+msgstr ""
+
+#. Author URI of the plugin
+#: protoxen-comment-control.php
+msgid "https://protoxen.com/"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:48
+msgid "ProtoXen Comment Control Settings"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:49
+msgid "Comment Control"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:132
+msgid "Settings"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:195
+msgid "Settings saved successfully"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:196
+msgid "Your comment rules and protection policies have been updated."
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:198
+msgid "Close notification"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:210
+msgid "ProtoXen Comment Control Studio"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:211
+msgid "Zero-bloat comment governance, invisible anti-spam, and privacy optimization."
+msgstr ""
+
+#. translators: %s: formatted number of blocked spam bots
+#: includes/class-protoxen-comment-control-admin.php:222
+#, php-format
+msgid "%s Spam Bots Blocked"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:232
+msgid "Crafted by"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:247
+msgid "Lifecycle & Rules"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:251
+msgid "Anti-Spam Shield"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:255
+msgid "Privacy & Speed"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:263
+msgid "Global & Post-Type Controls"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:271
+msgid "Disable Comments Globally (Killswitch)"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:272
+msgid "Instantly closes and hides comment forms across your entire WordPress installation."
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:282
+msgid "Disable Comments on Pages"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:283
+msgid "Automatically closes comments on all WordPress static pages (post_type = page)."
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:293
+msgid "Disable Comments on Media / Attachments"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:294
+msgid "Completely disables discussion support on media attachments to prevent backdoor spam."
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:300
+msgid "Disable on Custom Post Types"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:314
+msgid "Lifecycle & Length Policies"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:322
+msgid "Automatically Close Comments on Old Posts"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:323
+msgid "Close comments on articles older than the specified number of days."
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:325
+msgid "Close after:"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:327
+msgid "days"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:338
+msgid "Enforce Minimum Comment Length"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:339
+msgid "Stops low-effort spam comments (e.g., \"Thanks!\", \"Nice post!\")."
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:341
+msgid "Minimum characters:"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:343
+#: includes/class-protoxen-comment-control-admin.php:359
+msgid "characters"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:354
+msgid "Enforce Maximum Comment Length"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:355
+msgid "Prevents massive essay spam dumps and buffer overload attacks."
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:357
+msgid "Maximum characters:"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:369
+msgid "Zero-Asset Invisible Anti-Spam Protection"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:377
+msgid "Semantic Honeypot Shield"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:378
+msgid "Injects an invisible trap field that only bots fill. Catches automated crawler bots with 0 KB JavaScript."
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:388
+msgid "Cryptographic Speed-Trap"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:389
+msgid "Blocks submissions that occur faster than human typing speed using encrypted timestamp tokens."
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:391
+msgid "Minimum elapsed time:"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:393
+msgid "seconds"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:400
+msgid "Link & Backlink Governance"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:408
+msgid "Remove Author \"Website\" Field"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:409
+msgid "Completely strips the author URL input from the comment form, eliminating backlink incentive spammers."
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:419
+msgid "Hyperlink Gatekeeper"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:420
+msgid "Restrict the number of hyperlinks allowed inside comment text."
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:422
+msgid "Maximum links:"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:424
+msgid "Action if exceeded:"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:426
+msgid "Hold in Moderation Queue"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:427
+msgid "Reject Immediately (Error 400)"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:438
+msgid "Privacy & Speed Enhancements"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:446
+msgid "Anonymize Commenter IP Address"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:447
+msgid "Replaces visitor IP addresses with 127.0.0.1 before saving to the database. Note: commenter names, email addresses, and comment content are still stored by WordPress."
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:457
+msgid "Clean ?replytocom Query Loop (Google Crawl Budget Saver)"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:458
+msgid "Replaces reply query strings with clean in-page anchors and 301 redirects crawlers to the canonical post URL to save crawl budget."
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:468
+msgid "Disable External Gravatars"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:469
+msgid "Prevents 20–100+ external DNS lookups to Gravatar.com on discussion-heavy posts. Massive boost to PageSpeed and Core Web Vitals."
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:477
+msgid "Save All Changes"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:482
+msgid "ProtoXen Performance Suite"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:483
+msgid "Elevate your WordPress experience with zero bloat."
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:486
+msgid "Documentation"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-admin.php:488
+msgid "ProtoXen.com"
+msgstr ""
+
+#. translators: %d: Minimum required character count
+#: includes/class-protoxen-comment-control-rules.php:149
+#, php-format
+msgid "Error: Your comment is too short. Please provide a more detailed comment with at least %d characters."
+msgstr ""
+
+#: includes/class-protoxen-comment-control-rules.php:152
+msgid "Comment Too Short"
+msgstr ""
+
+#. translators: %d: Maximum allowed character count
+#: includes/class-protoxen-comment-control-rules.php:168
+#, php-format
+msgid "Error: Your comment is too long. Please shorten your comment to under %d characters."
+msgstr ""
+
+#: includes/class-protoxen-comment-control-rules.php:171
+msgid "Comment Too Long"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-shield.php:76
+msgid "Do not fill this field if you are a human:"
+msgstr ""
+
+#: includes/class-protoxen-comment-control-shield.php:123
+msgid "Spam detected. Comment rejected."
+msgstr ""
+
+#: includes/class-protoxen-comment-control-shield.php:124
+msgid "Spam Blocked"
+msgstr ""
+
+#. translators: %d: Minimum required seconds to submit
+#: includes/class-protoxen-comment-control-shield.php:149
+#, php-format
+msgid "Error: You submitted the comment too quickly (under %d seconds). Please slow down and try again."
+msgstr ""
+
+#: includes/class-protoxen-comment-control-shield.php:152
+msgid "Submission Too Fast"
+msgstr ""
+
+#. translators: %d: Maximum allowed links
+#: includes/class-protoxen-comment-control-shield.php:176
+#, php-format
+msgid "Error: Comments containing more than %d link(s) are not accepted."
+msgstr ""
+
+#: includes/class-protoxen-comment-control-shield.php:179
+msgid "Link Limit Exceeded"
+msgstr ""

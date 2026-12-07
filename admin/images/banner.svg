@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1544 500" width="1544" height="500">
+  <defs>
+    <!-- Deep Studio Ocean Gradient -->
+    <linearGradient id="ccBannerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#082f49" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+
+    <!-- Title Gradient -->
+    <linearGradient id="ccTitleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+
+    <!-- Sky-Cyan Gradient -->
+    <linearGradient id="ccAccentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+
+    <!-- Ambient Glows -->
+    <radialGradient id="ccGlowSky" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="ccGlowEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Subtle Dot Grid -->
+    <pattern id="ccDotGrid" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2" fill="#ffffff" fill-opacity="0.06" />
+    </pattern>
+
+    <filter id="ccDropShadow" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#020617" flood-opacity="0.6" />
+    </filter>
+
+    <filter id="ccPillShadow" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#020617" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <!-- Canvas Background + Dot Grid -->
+  <rect width="1544" height="500" fill="url(#ccBannerBg)" />
+  <rect width="1544" height="500" fill="url(#ccDotGrid)" />
+
+  <!-- Ambient Glows -->
+  <circle cx="240" cy="90" r="320" fill="url(#ccGlowSky)" />
+  <circle cx="1260" cy="360" r="360" fill="url(#ccGlowEmerald)" />
+
+  <!-- Left: Brand Identity & Updated Content -->
+  <g transform="translate(96, 74)">
+    <!-- ProtoXen Badge -->
+    <rect x="0" y="0" width="184" height="44" rx="22" fill="#0c4a6e" fill-opacity="0.85" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="2" />
+    <circle cx="30" cy="22" r="7" fill="#10b981" />
+    <text x="106" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif" font-size="20" font-weight="700" fill="#bae6fd" text-anchor="middle" letter-spacing="2.4">PROTOXEN</text>
+
+    <!-- Main Title -->
+    <text x="0" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif" font-size="60" font-weight="800" fill="url(#ccTitleGrad)" letter-spacing="-1">ProtoXen Comment Control</text>
+
+    <!-- Updated Subtitle -->
+    <text x="0" y="174" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif" font-size="27" font-weight="400" fill="#94a3b8">Zero-Bloat Comment Governance, Anti-Spam Shield &amp; GDPR Privacy.</text>
+
+    <!-- Feature Pills Grid (2x2, crisp vector icons, zero emojis) -->
+    <g transform="translate(0, 218)">
+      <!-- Pill 1: 0 KB Frontend Assets -->
+      <rect x="0" y="0" width="310" height="56" rx="14" fill="#1e293b" fill-opacity="0.85" stroke="#334155" stroke-width="2" />
+      <g transform="translate(22, 16)" stroke="#38bdf8" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+      </g>
+      <text x="60" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="600" fill="#e2e8f0">0 KB Frontend Assets</text>
+
+      <!-- Pill 2: Invisible Honeypot -->
+      <rect x="330" y="0" width="310" height="56" rx="14" fill="#1e293b" fill-opacity="0.85" stroke="#334155" stroke-width="2" />
+      <g transform="translate(352, 16)" stroke="#10b981" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+        <path d="M9 12l2 2 4-4" />
+      </g>
+      <text x="390" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="600" fill="#e2e8f0">Invisible Spam Shield</text>
+
+      <!-- Pill 3: IP Anonymization -->
+      <rect x="0" y="72" width="310" height="56" rx="14" fill="#1e293b" fill-opacity="0.85" stroke="#334155" stroke-width="2" />
+      <g transform="translate(22, 88)" stroke="#a78bfa" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+      </g>
+      <text x="60" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="600" fill="#e2e8f0">GDPR IP Anonymizer</text>
+
+      <!-- Pill 4: SEO Crawl Optimizer -->
+      <rect x="330" y="72" width="310" height="56" rx="14" fill="#1e293b" fill-opacity="0.85" stroke="#334155" stroke-width="2" />
+      <g transform="translate(352, 88)" stroke="#f59e0b" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </g>
+      <text x="390" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="600" fill="#e2e8f0">SEO Crawl Optimizer</text>
+    </g>
+  </g>
+
+  <!-- Right: Stylized Governance Control Card Showcase -->
+  <g transform="translate(1030, 48)">
+    <!-- Back Decorative Ghost Card -->
+    <rect x="44" y="14" width="388" height="380" rx="28" fill="#0284c7" fill-opacity="0.18" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="2" transform="rotate(4 238 204)" />
+
+    <!-- Main Control Panel Card -->
+    <g filter="url(#ccDropShadow)">
+      <rect x="16" y="16" width="388" height="380" rx="28" fill="#ffffff" fill-opacity="0.98" />
+
+      <!-- Header Bar -->
+      <circle cx="64" cy="64" r="20" fill="#e0f2fe" />
+      <path d="M64 52 L75 56 V65 C75 72 64 78 64 78 C64 78 53 72 53 65 V56 Z" fill="#0284c7" />
+      <rect x="100" y="54" width="160" height="12" rx="6" fill="#0f172a" />
+      <rect x="100" y="74" width="100" height="8" rx="4" fill="#94a3b8" />
+
+      <!-- Rule Row 1 (Active Toggle) -->
+      <rect x="44" y="114" width="332" height="58" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2" />
+      <rect x="64" y="136" width="150" height="12" rx="6" fill="#334155" />
+      <rect x="292" y="129" width="60" height="28" rx="14" fill="#0284c7" />
+      <circle cx="338" cy="143" r="10" fill="#ffffff" />
+
+      <!-- Rule Row 2 (Active Toggle) -->
+      <rect x="44" y="186" width="332" height="58" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2" />
+      <rect x="64" y="208" width="170" height="12" rx="6" fill="#334155" />
+      <rect x="292" y="201" width="60" height="28" rx="14" fill="#10b981" />
+      <circle cx="338" cy="215" r="10" fill="#ffffff" />
+
+      <!-- Rule Row 3 (Active Toggle) -->
+      <rect x="44" y="258" width="332" height="58" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2" />
+      <rect x="64" y="280" width="130" height="12" rx="6" fill="#334155" />
+      <rect x="292" y="273" width="60" height="28" rx="14" fill="#0284c7" />
+      <circle cx="338" cy="287" r="10" fill="#ffffff" />
+
+      <!-- Bottom Action Bar -->
+      <rect x="44" y="334" width="332" height="40" rx="10" fill="url(#ccAccentGrad)" />
+      <text x="210" y="361" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">Shield Active</text>
+    </g>
+
+    <!-- Floating Zero-JS Badge (Top Right) -->
+    <g transform="translate(274, -4)" filter="url(#ccPillShadow)">
+      <rect x="0" y="0" width="160" height="42" rx="21" fill="#0f172a" stroke="#10b981" stroke-opacity="0.65" stroke-width="2" />
+      <circle cx="24" cy="21" r="6" fill="#10b981" />
+      <text x="92" y="27" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="600" fill="#e2e8f0" text-anchor="middle">0 KB Assets</text>
+    </g>
+  </g>
+</svg>
